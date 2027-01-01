@@ -49,8 +49,8 @@ Codex puede usar `buscar_articulos` a través del servidor local. La consulta y 
 Requiere Python 3.11 o posterior.
 
 ```powershell
-git clone https://github.com/Carl-RojS/bibliografia-mcp.git
-cd bibliografia-mcp
+git clone https://github.com/Carl-RojS/bibliografia-mcp-copia.git
+cd bibliografia-mcp-copia
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -e .
 codex mcp add bibliografia-tesis -- "$PWD\.venv\Scripts\python.exe" -m bibliografia_mcp.server
