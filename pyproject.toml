@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bibliografia-mcp"
+version = "0.2.0"
+description = "Servidor MCP personal para búsquedas bibliográficas reproducibles"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["mcp>=1.30,<2", "httpx>=0.28,<0.29", "tzdata>=2025.2"]
+
+[project.scripts]
+bibliografia-mcp = "bibliografia_mcp.server:main"
+
+[tool.setuptools.packages.find]
+include = ["bibliografia_mcp*"]
